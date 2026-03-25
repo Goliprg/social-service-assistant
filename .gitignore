@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+page_cache.json
+service_db.json
+.env
